@@ -57,6 +57,9 @@
 ==
 ## Diagrams:
 
+<img width="812" height="406" alt="image" src="https://github.com/user-attachments/assets/c0d63611-3c8f-43ca-a09e-b2e3a36e64d2" />
+
+<img width="803" height="326" alt="image" src="https://github.com/user-attachments/assets/454e3ac3-2b1f-4161-9736-69393159b752" />
 
 
 
