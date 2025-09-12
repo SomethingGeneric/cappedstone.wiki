@@ -1,6 +1,4 @@
 # Architecture 
-
-==
 ## Component Overview:
 ### Headless Server (Backend)
 * Harden/Lock down server to collect data/info from endpoints
@@ -26,7 +24,6 @@
   * Outdated things?
   * Outstanding config issues / auth failures etc
 
-==
 ## OS targets:
 ### Linux
 * Systemd-based (Debian, Rocky, etc)
@@ -39,7 +36,6 @@
 * WKS
 * Server (core)
 
-==
 ## Demo/Testing Tools:
 * Proxmox - Deployment Test Scripts + Terraform/Ansible
 * VMs for sample env
@@ -53,7 +49,6 @@
     * Install Scripts based on OS type (apt, dnf/yum, Windows Whatever)
     * Setup host as Endpoint “0”
 
-==
 ## Diagrams:
 
 <img width="812" height="406" alt="image" src="https://github.com/user-attachments/assets/c0d63611-3c8f-43ca-a09e-b2e3a36e64d2" />
