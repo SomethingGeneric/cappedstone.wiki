@@ -38,7 +38,6 @@
 ### Windows
 * WKS
 * Server (core)
-* (presumably any variant since endpoint is headless
 
 ==
 ## Demo/Testing Tools:
