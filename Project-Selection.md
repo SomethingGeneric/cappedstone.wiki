@@ -1,0 +1,3 @@
+# Idea 1: Homelab/small business focused endpoint management
+## Problem Statement
+Small Businesses (and internet hobbyists) are starting to enjoy the benefits of virtualization with platforms like Proxmox, in order to run increasingly complex infrastructure setups with multiple VMs, containers, different operating systems, etc. However, many of them don’t create their infrastructure with easy automation tools like Ansible/Terraform etc, and then because manually updating lots of VMs and containers can be a pain, it might just stop getting done.
