@@ -14,3 +14,23 @@ Matt - speaking for myself, selfishly, I’d like to at least get automatic noti
 
 ## Architecture
 * [[Project 1 Architecture Notes]]
+
+
+# Idea 2: Cyber Range with Proxmox for competition practice
+## Problem Statement:
+Repeatable environments for competition training that are minimal work to set up & tear down between events, and that allow sufficient flexibility to ensure the students doing the training sessions have unique challenges each time.
+
+## Proposed Solution
+Proxmox + Terraform + helper scripts to generate and apply VM configurations, Proxmox credentials/permissions, virtual networking, etc.
+
+## Scope
+We’re already in the beginning stages of this for ChampSec (Competitive Cyber Club), as we have a bunch of old ITS division hardware and donated networking gear that we’ve made into a Proxmox cluster. In the previous year, I started making a python package for the Proxmox REST API, and some basic scripts to ensure our range has the appropriate users, and that they automatically get the correct permissions for their range VMs at each club meeting session.
+
+## References
+Erik’s previous capstone project
+
+Maybe we can incorporate Paul/Oliver’s Proxmox as block-code project???
+
+Steal Ansible stuff from CCDC black team from previous years
+
+I have not been able to find any open-source tools/solutions for Cyber Ranges on Proxmox  (though there are plenty of people who seem to have commercial products for running a cyber range)
