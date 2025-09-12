@@ -11,3 +11,4 @@ In terms of achievability within our senior year, we think that we could achieve
 
 Matt - speaking for myself, selfishly, I’d like to at least get automatic notifications for VM guests that need apt updates applied, and ideally I’d like the auto-updater to plug into Proxmox and run snapshots on the VMs before applying updates. (My homelab is Proxmox, and 90% of my guests are apt-based) Ideally we’d make the hypervisor integration pluggable, so that our software could be used with any hypervisor, and still retain the ability to roll back if the forced auto-update policy is too aggressive and breaks something.
 
+
