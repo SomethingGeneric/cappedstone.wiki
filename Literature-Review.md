@@ -9,6 +9,7 @@
 6. BitDefender (https://www.bitdefender.com/en-us/business/)
 7. ESET? {Champlain uses for AV, but seems like they also have patch mgmt} (https://help.eset.com/?segment=business&lang=en-US)
 8. https://batchpatch.com/
+9. Ivanti Security Controls (Specifically mentioned vCenter snapshot support!!)
 
 ## SIEM Tools
 1. Wazuh
