@@ -1,0 +1,1 @@
+# Review of existing solutions for VM/workstation management (updates/patches, configuration issues)
