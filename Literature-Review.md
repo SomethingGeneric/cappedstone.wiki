@@ -12,6 +12,10 @@
 ## SIEM Tools
 1. Wazuh
 2. ELK Stack
+3. Splunk
+4. MS Sentinel
+5. CrowdStrike 
+6. ManageEngine Log360
 
 ## Our desired functions
 * Report on updates applied, ensure endpoints have an auto-update method (`unattended-upgrades` on Debian*, GPO for auto Win update, etc)
