@@ -1,6 +1,6 @@
 # Review of existing solutions for VM/workstation management (updates/patches, configuration issues)
 
-## Patch mgmt / general endpoint management
+## Patch mgmt / general endpoint management / AV
 1. ManageEngine (https://www.manageengine.com/products/desktop-central/patch-management-uem.html)
 2. Azure Arc / Other MS products? (https://learn.microsoft.com/en-us/azure/azure-arc/overview)
 3. NinjaOne (https://www.ninjaone.com/)
