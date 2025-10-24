@@ -1,6 +1,6 @@
 # Tools List (what can the sysadmin ask the program to do on endpoint(s)?
 ## Linux:
-* Check for updates (dnf, apt)
+* Check/apply for updates (dnf, apt)
 * Check systemd units
 * Check kernel version
 
