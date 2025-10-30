@@ -1,1 +1,9 @@
-waa
+To test that we've achieved the creation of a useful tool for securing and managing endpoints (mostly virtual in Proxmox), we will build and test using the following setup.
+
+## Virtual Machines in the cyber.local Proxmox
+<img width="1608" height="660" alt="image" src="https://github.com/user-attachments/assets/9ecf92c2-f734-4b4d-9ff1-29f0017281b1" />
+
+* Backend Server - Debian 13 VM
+* Mgmt Box - Xubuntu
+* Test Endpoint 01 - Windows 11
+* Test Endpoint 02 - Debian 13
