@@ -1,4 +1,5 @@
 # Review of existing solutions for VM/workstation management (updates/patches, configuration issues)
+We feel as though our project idea should combine aspects of a SIEM product (Security information event management) and also elements of more general endpoint management platforms. Thus, we've separated our comparison into the two categories, and included some products that also offer general antivirus features.
 
 ## Patch mgmt / general endpoint management / AV
 1. ManageEngine (https://www.manageengine.com/products/desktop-central/patch-management-uem.html)
