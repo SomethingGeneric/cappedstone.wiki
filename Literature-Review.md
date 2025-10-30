@@ -3,7 +3,7 @@ We feel as though our project idea should combine aspects of a SIEM product (Sec
 
 ## Patch mgmt / general endpoint management / AV
 ### ManageEngine (https://www.manageengine.com/products/desktop-central/patch-management-uem.html)
-ManageEngine's patch management pushes patches to endpoints, and allows for easy audits to meet compliance requirements. It supports Windows, Linux, MacOS, and mobile platforms. 
+ManageEngine's patch management pushes patches to endpoints, and allows for easy audits to meet compliance requirements. It supports Windows, Linux, MacOS, and mobile platforms. Patch Management can be combined with Endpoint Central for more general management tasks of an endpoint inventory, offering software deployment, OS configuration, remote control, etc.
 
 ### Azure Arc / Other MS products? (https://learn.microsoft.com/en-us/azure/azure-arc/overview)
 
