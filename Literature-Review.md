@@ -15,7 +15,8 @@ ManageEngine's patch management pushes patches to endpoints, and allows for easy
 
 ### ESET? {Champlain uses for AV, but seems like they also have patch mgmt} (https://help.eset.com/?segment=business&lang=en-US)
 
-### ??? https://batchpatch.com/
+### BatchPatch (https://batchpatch.com/)
+BatchPatch offers Windows-only patching management for Windows clients that are Win10/Srv2016 and newer. Uses PsExec to connect to the managed hosts, so no endpoint program is needed on each one.
 
 ### Ivanti Security Controls (Specifically mentioned vCenter snapshot support!!)
 
