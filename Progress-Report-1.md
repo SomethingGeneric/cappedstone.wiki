@@ -28,6 +28,5 @@ Node.js/electron, so it's cross-platform GUI.
 Application to allow admins to view their inventory of endpoints, dispatch tasks to them, and view task results
 
 ## Backend server
-Language unsure (probably either Go or Python).
-Database containing endpoints and each's pending/completed/failed tasks, with output or errors as appropriate
+Go Server/Database containing endpoints and each's pending/completed/failed tasks, with output or errors as appropriate
 
