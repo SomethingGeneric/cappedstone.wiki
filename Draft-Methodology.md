@@ -34,5 +34,6 @@ For each host, which will be held as `hosts/tasks` (probably YAML?) there's a li
 Task ID | Task_Name | Args | Assigned_At |
 
 1 | checkupdates | NULL | 13:00 11/02/25
+2 | shell | ls -la | 13:04 11/02/25
 ```
 
