@@ -38,15 +38,52 @@ Task ID | Task_Name | Args | Assigned_At |
 2 | shell | ls -la | 13:04 11/02/25
 ```
 
-# Communication Spec
+## Communication Spec
 All components of this stack will communicate using HTTP with TLS encryption (HTTPS)
 Agent will seek server response on port 5900 (default, can be changed.)
 
-## General Flow
+### General Flow
 Agent exec should support either "daemon" mode, where you just run the exec, and every <X> interval it reaches out to the server to see if there are any tasks for it, or in a "cron" mode, where it immediately checks with the server for any tasks, does them, and then exits.
 
 The interval for daemon mode can be configured in the conf file which will also have the ip/port for server.
 
-## Cert Management
+### Cert Management
 The endpoint exec should trust the cert advertised by the server on first start, and fail later if it changed (can be a flag in exec arguements as well).
 
+## API Spec
+
+When a client opens a socket to the server, it should `GET /tasks/<id>`, which should return a list of task IDs and associated commands to execute:
+
+```json
+{
+    "tasks": [
+        {
+            "id": "xyyhgiufngf",
+            "command": "apt update && apt list --upgradable"
+        },
+        {
+            "id": "uhifughufg",
+            "command": "df -h"
+        }
+    ]
+}
+```
+
+The client should then return something like the following after executing the tasks: `POST /tasks/<id>`
+
+```json
+{
+    "task_results": [
+        {
+            "id": "xyyhgiufngf",
+            "exit_code": 0,
+            "stdout": "found 123 packages to update"
+        },
+        {
+            "id": "uhifughufg",
+            "exit_code": 0,
+            "stdout": "<stdout here>"
+        }
+    ]
+}
+```
