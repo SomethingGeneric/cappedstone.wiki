@@ -17,7 +17,7 @@ To show that we have achieved the level of technical completeness that we strive
 * Grab the IP address of each endpoint via the OS, and also the Proxmox hypervisor (via guest-tools)
 
 ## Data Layout 
-(Could change in 2nd semester?)
+(Could change in 2nd semester?)<br/>
 In order for all components of our capstone to communicate properly and ensure functionality, we'll be using the following layout to store and communicate:
 
 ### Endpoint
