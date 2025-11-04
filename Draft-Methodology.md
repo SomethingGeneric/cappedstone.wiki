@@ -59,11 +59,13 @@ When a client opens a socket to the server, it should `GET /tasks/<id>`, which s
     "tasks": [
         {
             "id": "xyyhgiufngf",
-            "command": "apt update && apt list --upgradable"
+            "name": "shell",
+            "arg": "apt update && apt list --upgradable"
         },
         {
             "id": "uhifughufg",
-            "command": "df -h"
+            "name": "shell",
+            "arg": "df -h"
         }
     ]
 }
