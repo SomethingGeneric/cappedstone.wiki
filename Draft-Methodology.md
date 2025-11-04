@@ -15,3 +15,24 @@ To show that we have achieved the level of technical completeness that we strive
 * Examine scheduled tasks on the Windows endpoint to spot a (planted) malicious one
 * Audit crontab entries from the Debian box to show a (planted) "malicious" script
 * Grab the IP address of each endpoint via the OS, and also the Proxmox hypervisor (via guest-tools)
+
+## Data Layout 
+(Could change in 2nd semester?)
+In order for all components of our capstone to communicate properly and ensure functionality, we'll be using the following layout to store and communicate:
+
+### Endpoint
+The "endpoints" file (later an SQL table?) is:
+```md
+Endpoint ID | IP | OS FAMILY | OS | Tasks <List> | Last Seen | Next Expected At
+
+1 | 192.168.1.13 | Linux | Debian | Task_list_ref | 10:00:00 11/2/25 | 10:05:00 11/2/25
+```
+
+### Task List
+For each host, which will be held as `hosts/tasks` (probably YAML?) there's a list of tasks, as such:
+```md
+Task ID | Task_Name | Args | Assigned_At |
+
+1 | checkupdates | NULL | 13:00 11/02/25
+```
+
