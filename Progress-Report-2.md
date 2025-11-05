@@ -8,3 +8,5 @@
 
 <br/>
 <iframe src="https://github.com/SomethingGeneric/cappedstone/wiki/Draft-Methodology" allowfullscreen></iframe>
+
+<marquee>lol</marquee>
