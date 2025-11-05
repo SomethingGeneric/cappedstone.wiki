@@ -6,5 +6,5 @@
 * Bootstrap a Go client program to ping the server, and print task data
 * Add Wiki docs for the current state instructions to build/run
 
-
-<iframe src="https://github.com/SomethingGeneric/cappedstone/wiki/Draft-Methodology"/>
+<br/>
+<iframe src="https://github.com/SomethingGeneric/cappedstone/wiki/Draft-Methodology" allowfullscreen></iframe>
