@@ -22,7 +22,7 @@ To show that we have achieved the level of technical completeness that we strive
 In order for all components of our capstone to communicate properly and ensure functionality, we'll be using the following layout to store and communicate:
 
 ### Endpoint
-The "endpoints" file (later an SQL table?) is:
+The "endpoints" CSV file (later an SQL table?) is:
 ```md
 Endpoint ID | IP | OS FAMILY | OS | Tasks <List> | Last Seen | Next Expected At
 
@@ -30,7 +30,7 @@ Endpoint ID | IP | OS FAMILY | OS | Tasks <List> | Last Seen | Next Expected At
 ```
 
 ### Task List
-For each host, which will be held as `hosts/tasks` (probably YAML?) there's a list of tasks, as such:
+For each host, which will be held as `hosts/tasks.csv` (probably YAML?) there's a list of tasks, as such:
 ```md
 Task ID | Task_Name | Args | Assigned_At |
 
