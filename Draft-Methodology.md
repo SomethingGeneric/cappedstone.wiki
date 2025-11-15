@@ -24,7 +24,7 @@ In order for all components of our capstone to communicate properly and ensure f
 ### Endpoint
 The "endpoints" CSV file (later an SQL table?) is:
 ```md
-Endpoint ID | IP | OS FAMILY | OS | Tasks <List> | Last Seen | Next Expected At
+Endpoint ID | IP | OS FAMILY | OS | Tasks_List_ID | Last Seen | Next Expected At
 
 1 | 192.168.1.13 | Linux | Debian | Task_list_ref | 10:00:00 11/2/25 | 10:05:00 11/2/25
 ```
