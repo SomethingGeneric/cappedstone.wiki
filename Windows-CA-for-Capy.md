@@ -115,3 +115,6 @@ If you don't have or want to use Active Directory, you can run OpenSSL on Window
    - `ca-cert.pem`: Distribute to ALL hosts (backend + all CapyDaemon instances)
    - `backend-cert.pem` + `backend-key.pem`: Deploy to backend server
    - `capydaemon-hostXX-cert.pem` + `capydaemon-hostXX-key.pem`: Deploy to respective hosts
+
+### Additional Resources:
+* [Windows CA Setup Notes](https://docs.google.com/document/d/1dVbXAi2xoyMyMzn829hqGQotXMAGqQAu6T0Y2AM4ikI/edit?usp=sharing)
