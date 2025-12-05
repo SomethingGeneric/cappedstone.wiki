@@ -6,7 +6,7 @@ Based on our findings in the Literature Review, we determined that Osquery would
 Additional Documentation on Osquery can be found --> [Here](https://docs.google.com/document/d/1QIemENG_eZVD-3U961sz39jLa-VxD-dvxqX7P0LCPkw/edit?tab=t.0)
 
 ## Integration
-For this project, Osquery will be used to gather specific logs of system information via a scheduled task which can then be sent back to the backend server to be collected and stored on a database server (SQL Database Server).
+For this project, Osquery will be used to gather specific logs of system information via a scheduled task which can then be sent back to the backend server to be collected and stored on a database server (SQLite Database Server or similar).
 
 ### Overview Diagram
 
