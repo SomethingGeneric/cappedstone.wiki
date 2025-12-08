@@ -100,8 +100,11 @@ commands = [
 #### **Cert Management**
 
 To ensure that each element of the system communicates securely with each other, we will be using Mutual TLS because it provides bidirectional authentication where both the backend server and the endpoint program can verify each other's identities using X.509 certificates before establishing a connection.  
+
 Mutual TLS provides strong bidirectional authentication, ensuring that both the backend API and the endpoint agent verify each other’s identities. This prevents unauthorized hosts from connecting to the backend and blocks the endpoint from talking to rogue servers, directly mitigating impersonation attacks. All communication—such as task dispatch, status reports, and configuration pulls—is encrypted by default, and certificates avoid the common pitfalls of API keys or tokens since they’re harder to extract, can be revoked, and don’t expose static credentials.  
+
 Because the endpoint always initiates outbound connections, mTLS fits naturally into the pull-based design without introducing extra complexity. It also works reliably across Linux, Windows, macOS, and BSD through Go’s `crypto/tls` package, simplifying multi-platform support. Once a basic PKI is in place, issuing certificates to scale from a handful of hosts to hundreds becomes straightforward, making mTLS an operationally efficient choice.  
+
 However, it is true that using mTLS introduces some operational overhead because it requires a full public key infrastructure to issue, renew, and revoke certificates for every monitored host. The initial setup involves creating a certificate authority and generating certificates for both the backend and all endpoint agent instances, and ongoing maintenance includes rotating certificates before they expire as well as revoking those belonging to compromised or decommissioned systems. While managing certificates manually is feasible for fewer than ten hosts, scaling beyond a hundred quickly demands automated tooling and secure distribution processes. For the scope of testing our project, we will be establishing a Windows server based CA, with manual certificates, however we will build a mechanism for endpoint agents to request renewal through the backend server.  
 
 
