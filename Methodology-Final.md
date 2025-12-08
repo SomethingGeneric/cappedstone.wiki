@@ -13,7 +13,7 @@ To test that we've successfully built a useful tool for securing and managing en
 
 ### **Virtual Machines in the cyber.local Proxmox**
 
-![][image1]  
+<img width="619" height="256" alt="image" src="https://github.com/user-attachments/assets/fac5ef15-2dc0-447c-9073-87d49ed441f7" />
 To simulate the smallest possible deployment, while still ensuring that we cover both Windows and Linux, the most likely OS types that one might want to monitor, either as a physical machine or a virtual resource, we have chosen the following set of VMs.
 
 * Backend Server \- Debian 13 VM \- Communicates with endpoints to send tasks and receive results back  
