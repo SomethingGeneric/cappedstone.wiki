@@ -9,6 +9,8 @@ To ensure that endpoints can seamlessly enroll with the backend, the backend als
 
 We find this to be an acceptable compromise, as an attacker would gain no benefit from allowing their endpoint (or API clone) to be controlled by the backend server issuing commands. Additionally, the management API (by which administrators add tasks to be executed) is restricted to localhost by default, as it is expected in most deployments that the backend and management UI are run on the same host system.[^1]
 
+[^1]: If they are not, it is fairly easy to change the backend’s config to accept a different IP for the management program, and to copy the `operator.key` and `operator.crt` that the backend requires onto whatever system runs the management UI, for all management-related API routes to work.
+
 One current limitation of our system is that we have not yet implemented a cert roll-over functionality, so if the agent version gets upgraded, it may no longer trust the backend’s certificates. In the future, this will be fairly trivial to fix, by instructing the backend to issue a warning to all agents that it is being upgraded, and then for the agents to re-request a certificate using the enrollment HTTP endpoint after a certain period of time.
 
 **Proof of Work/Documentation:**
@@ -23,5 +25,3 @@ This screenshot shows the backend running, loading its existing certificates, an
 
 <img width="1244" height="584" alt="image" src="https://github.com/user-attachments/assets/0b91cad7-ea72-4de7-8537-1e90ccfb14a3" />
 
-
-[^1]:  If they are not, it is fairly easy to change the backend’s config to accept a different IP for the management program, and to copy the `operator.key` and `operator.crt` that the backend requires onto whatever system runs the management UI, for all management-related API routes to work.
