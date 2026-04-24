@@ -27,5 +27,7 @@
 <summary>Progress Reports</summary>
 <ul>
 <il><a href="https://github.com/SomethingGeneric/cappedstone/wiki/Spring%3A%20Progress-Report-1">Progress Report 1</a><br></il>
+<il><a href="https://github.com/SomethingGeneric/cappedstone/wiki/Spring%3A%20Progress-Report-2">Progress Report 2</a><br></il>
+
 </ul>
 </details>
